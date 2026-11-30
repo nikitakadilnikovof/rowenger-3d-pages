@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ürün modellerini her açıdan inceleyebileceğiniz etkileşimli 3B vitrin.">
+  <meta name="theme-color" content="#171412">
+  <title>Rowenger — 3B Ürün Vitrini</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./vendor/model-viewer.min.js" type="module"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner shell">
+      <a class="wordmark" href="#top" aria-label="Rowenger ana sayfası"><img src="./assets/rowenger-logo.svg" alt="Rowenger" width="156" height="20"></a>
+      <nav aria-label="Vitrin bölümleri"><a href="#catalog">Katalog</a></nav>
+    </div>
+  </header>
+
+  <main class="shell" id="top">
+    <section class="showcase" aria-labelledby="product-name">
+      <div class="intro">
+        <p class="eyebrow">3B ürün vitrini</p>
+        <h1 id="product-name" class="product-heading">Rowenger<br>WD-942</h1>
+        <p class="description" id="product-description">Metal ızgaralı, beyaz saplı ve şarj standlı elektrikli sivrisinek raketi.</p>
+        <dl class="details">
+          <div><dt>Biçim</dt><dd>GLB</dd></div>
+          <div><dt>Dosya boyutu</dt><dd id="product-size">591 KB</dd></div>
+        </dl>
+        <button class="button button-primary" type="button" id="open-viewer" aria-controls="stage"><span aria-hidden="true">◇</span> 3B olarak incele</button>
+      </div>
+
+      <div class="gallery">
+        <div class="stage" id="stage" data-view="loading" data-product="rowenger-wd-942" tabindex="-1">
+          <div class="stage-label" aria-hidden="true"><span class="stage-dot"></span> <span id="stage-mode">3B görünüm</span></div>
+          <div id="viewer-slot" class="viewer-slot"></div>
+          <img class="stage-image" id="stage-image" src="./assets/rowenger-wd-942.png" alt="Beyaz standında, gümüş renkli ızgarasıyla Rowenger WD-942 raketi" width="1160" height="1160" hidden>
+          <div class="stage-message" id="stage-message" role="status">3B model yükleniyor…</div>
+          <div class="toolbar" id="toolbar" role="group" aria-label="Model denetimleri" hidden>
+            <button class="zoom-control" type="button" id="zoom-out" aria-label="Uzaklaştır" title="Uzaklaştır">−</button>
+            <button class="zoom-control" type="button" id="zoom-in" aria-label="Yakınlaştır" title="Yakınlaştır">+</button>
+            <button type="button" id="reset-view" aria-label="Başlangıç açısına dön" title="Başlangıç açısına dön">↺</button>
+            <button type="button" id="spin-view" aria-label="Otomatik döndürme" title="Otomatik döndürmeyi durdur" aria-pressed="true">Ⅱ</button>
+            <button type="button" id="fullscreen" aria-label="Tam ekran" title="Tam ekran">⛶</button>
+          </div>
+        </div>
+        <div class="gallery-caption">
+          <div class="view-switch" role="group" aria-label="Görünüm modu">
+            <button type="button" id="model-tab" aria-pressed="true">3B</button>
+            <button type="button" id="photo-tab" aria-pressed="false">Görsel</button>
+          </div>
+          <p id="gallery-hint" hidden><span class="mouse-hint">Döndürmek için sürükleyin, yakınlaştırmak için fare tekerleğini kullanın.</span><span class="touch-hint">Döndürmek için sürükleyin, yakınlaştırmak için iki parmak kullanın.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <h2 id="catalog-title">Katalog</h2>
+        <span id="catalog-count">1 model</span>
+      </div>
+      <ul class="catalog-list" id="catalog-list"></ul>
+      <template id="product-card">
+        <li><button class="product-card" type="button" aria-pressed="false">
+          <span class="card-image" aria-hidden="true"><span class="card-placeholder">◇</span></span>
+          <span class="card-copy"><span class="card-title"></span><span class="card-meta"></span></span>
+          <span class="card-marker" aria-hidden="true"></span>
+        </button></li>
+      </template>
+    </section>
+  </main>
+
+  <footer class="page-footer shell"><span>Rowenger</span><span>3B ürün vitrini</span></footer>
+
+  <noscript><div class="noscript">Modeli 3B olarak incelemek için JavaScript’i etkinleştirin.</div></noscript>
+</body>
+</html>
